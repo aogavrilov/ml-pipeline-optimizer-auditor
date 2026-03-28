@@ -1,0 +1,43 @@
+{
+  "name": "ml-pipeline-optimizer-auditor",
+  "version": "1.0.0",
+  "description": "9 AI agents for ML/DL pipeline speed and memory optimization audit. Works with GitHub Copilot and Claude Code.",
+  "bin": {
+    "ml-pipeline-optimizer-auditor": "./cli.js"
+  },
+  "keywords": [
+    "machine-learning",
+    "mlops",
+    "pytorch",
+    "deep-learning",
+    "optimization",
+    "profiling",
+    "performance",
+    "gpu-optimization",
+    "inference",
+    "training",
+    "github-copilot",
+    "copilot-agents",
+    "ai-agents",
+    "memory-optimization",
+    "throughput",
+    "latency",
+    "distributed-training",
+    "torch-compile",
+    "cuda",
+    "diffusion-models"
+  ],
+  "author": "AOGavrilov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aogavrilov/ml-pipeline-optimizer-auditor.git"
+  },
+  "homepage": "https://github.com/aogavrilov/ml-pipeline-optimizer-auditor",
+  "files": [
+    "cli.js",
+    "agents/*.agent.md",
+    "LICENSE",
+    "README.md"
+  ]
+}
